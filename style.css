@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: skyblue;
+  margin: 20px;
+  text-align: center;
+}
+
+#taskInput {
+  background-color: rgb(219, 216, 216);
+  padding: 5px;
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+.add {
+  background-color: rgb(219, 216, 216);
+  font-size: 15px;
+  padding: 5px;
+}
+
+.add:hover {
+  background-color: rgb(179, 174, 174);
+  color: #fff;
+}
+
+.done {
+  text-decoration: line-through;
+  color: rgb(168, 165, 165);
+}
+
+.task {
+  margin: 5px 0;
+}
+
+.bt {
+  margin: 6px;
+}
+
+.box {
+  background-color: rgb(219, 216, 216);
+  padding: 4px;
+  margin: 7px;
+}
+
+.box:hover {
+  background-color: rgb(179, 174, 174);
+  color: #fff;
+}
+
+button {
+  margin-left: 10px;
+}
